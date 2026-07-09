@@ -4,6 +4,10 @@ I build LLM agents, RAG pipelines, and AI-powered products that ship — not jus
 
 Software Developer at Xavier AI, working on AI-powered data and document pipelines.
 
+## Building
+
+- **[mirror](https://github.com/Anam-Ashraf7/mirror)** — *a living memory of a person.* Three years of my meditation journals, turned into a temporal knowledge graph of the self that I can actually ask: *how much have I changed? what did I struggle with most — and how is it now? what patterns am I too close to see?* Entries come in by photo, text, or voice, pass a proofread gate, and become a bi-temporal graph (Graphiti + FalkorDB, Gemini extraction). Every answer is narrated by an LLM but **grounded in — and cited back to — what I actually wrote**, so the memory stays trustworthy across years. A background reflection engine surfaces the patterns I'm too close to see myself.
+
 ## Built
 
 - **PPT-transformation agent** — an agent (Claude + Lambda) that edits PowerPoint decks from natural-language prompts. Cut processing time from 2–3 min to under 50 sec while improving layout accuracy across a wider range of slide types.
