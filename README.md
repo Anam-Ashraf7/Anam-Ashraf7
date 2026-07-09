@@ -22,5 +22,3 @@ Software Developer at Xavier AI, working on AI-powered data and document pipelin
 **Infra** — AWS (Lambda, EC2, S3, RDS), Redis, Docker, GCP
 
 **Foundations** — Python, MySQL
-
-Coimbatore, India · anam.ashraf.7357@gmail.com · [LinkedIn](https://www.linkedin.com/in/anam-ashraf-291b39254/)
