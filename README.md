@@ -15,7 +15,7 @@ Software Developer at Xavier AI, working on AI-powered data and document pipelin
 - **60M+ record RAG/semantic search pipeline** on Qdrant — embedding, quantization, and hybrid vector+SQL retrieval, in production.
 - **LLM data-processing pipeline** — processing 17M+ records via SERP API, translation, Groq batching, and MySQL writes, with Redis-based fault-tolerant state tracking and 24/7 VM orchestration.
 - **[Lua](https://github.com/tryLua/lua)** — AI web builder that learns design and style from real websites and generates production-ready React components. Built the Chrome extension that captures design tokens from live sites, the extraction/embedding pipeline, and the retrieval/agent logic behind the generated components.
-- **[Refiner AI](https://github.com/abrahamjeron/Refiner.AI)** — analyzes GitHub repos and returns contextual code feedback and quizzes with an interactive rewrite-feedback loop. [Live](https://refiner-ai-261v.vercel.app)
+- **[Refiner AI](https://github.com/abrahamjeron/Refiner.AI)** — analyzes GitHub repos and returns contextual code feedback and quizzes with an interactive rewrite-feedback loop.
 - **[Scout AI](https://github.com/mugilan-sakthivel/ScoutAI)** — agentic hiring assistant that scrapes, dedupes, researches, and outreaches to candidates automatically.
 
 ## Stack
